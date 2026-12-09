@@ -1,8 +1,8 @@
 # Hospital-Management-System
 
-# Reg No:
-# Name:
-# Date:
+# Reg No: 212225240139  
+# Name: SARAVANAN S
+# Date: 25/11/2026
 
 
 # AIM:
@@ -41,6 +41,7 @@ Specifying the context and requirements of a system
 → Modeling the basic flow of events in a sina use case.
 
 
+<img width="1632" height="1306" alt="image" src="https://github.com/user-attachments/assets/95dadb5f-b680-4bfb-9a79-e039cb62d78b" />
 
 
 
@@ -60,6 +61,8 @@ Visually express any specific needs of a system and disseminate that information
 
 Create detailed charts that…
 
+<img width="1640" height="1178" alt="image" src="https://github.com/user-attachments/assets/f78abcca-c7a2-4df4-a8fe-493b2a763ab8" />
+
 
 
 # COMMUNICTION DIAGRAM:
@@ -69,6 +72,7 @@ A communication diagram offers the same information as a sequence diagram, but w
 Communication diagrams offer benefits similar to sequence diagrams, but they will offer a better understanding of how components communicate and interact with each other rather than solely emphasizing the sequence of events. They can be a useful reference for businesses, organizations, and engineers who need to visualize and understand the physical communications within a program. Try drawing a sequence diagram to:
 
 
+<img width="1662" height="1114" alt="image" src="https://github.com/user-attachments/assets/7093c195-cabe-421e-9938-d92a58c0cca7" />
 
 
 # PACKAGE DIAGRAM:
@@ -80,6 +84,7 @@ organization of the layered architecture within any UML classifier, such as a so
 A well-designed package diagram provides numerous benefits to those looking to create a visualization of their UML system or project.
 
 
+<img width="1610" height="1088" alt="image" src="https://github.com/user-attachments/assets/800c11cc-a058-4171-89d6-c91a18c91d46" />
 
 
 
@@ -98,8 +103,7 @@ Demonstrate the logic of an algorithm.
 
 Describe the steps performed in a UML use case.
 
-
-
+<img width="1224" height="1550" alt="image" src="https://github.com/user-attachments/assets/44561350-3158-4786-8108-616d2f75b31c" />
 
 
 # SEQUENCE DIAGRAM
@@ -119,6 +123,7 @@ Model the logic of a sophisticated procedure, function, or operation. See how ob
 
 Plan and understand the detailed functionality of an existing or future scenario.
 
+<img width="1678" height="1412" alt="image" src="https://github.com/user-attachments/assets/2f03f4b4-937d-452c-930e-c5cf3e7f2b5f" />
 
 
 
